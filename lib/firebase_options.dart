@@ -51,11 +51,11 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: '',
-    appId: '',
-    messagingSenderId: '',
-    projectId: 'fluttertest-243d0',
-    storageBucket: 'fluttertest-243d0.firebasestorage.app',
+    apiKey: 'AIzaSyAEMnVXAXF_q7UWHca9QMCeKpRlDzfxe9U',
+    appId: '1:994895965840:android:641936716f7052479eb215',
+    messagingSenderId: '994895965840',
+    projectId: 'test-6b290',
+    storageBucket: 'test-6b290.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
